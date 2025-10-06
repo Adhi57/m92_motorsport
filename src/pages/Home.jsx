@@ -1,9 +1,8 @@
 import { Navbar } from "../components/navbar";
 import { Hero } from "../components/Hero";
-import { AboutSection } from "../components/aboutSection";
+import { AboutSection } from "../components/AboutSection";
 import { TeamSection } from "../components/TeamSection";
 import { SeriesSection } from "../components/SeriesSection";
-import { SocialSection } from "../components/SocialSection";
 import { ScheduleSection } from "../components/ScheduleSection";
 import { Sponsors } from "../components/Sponsors";
 import { Footer } from "../components/Footer";
@@ -94,9 +93,9 @@ export const Home = () => {
                 <div className="flex lg:mx-30 lg:justify-between 2xl:mx-80 items-center mt-30">
                     <h1 className="font-oxanium text-white text-5xl text-left underline underline-offset-4 decoration-4 decoration-red-700">NEXT ON THE GRID</h1>
                     <div>
-                        <button class=" bg-red-700 hover:bg-red-500 text-white font-semibold py-2 px-6 rounded-md shadow-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-75 transition duration-150 ease-in-out">
+                        <a href="/schedule" class=" bg-red-700 hover:bg-red-500 text-white font-semibold py-2 px-6 rounded-md shadow-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-75 transition duration-150 ease-in-out">
                             VIEW ALL SCHEDULE
-                        </button>
+                        </a>
                     </div>
 
                 </div>

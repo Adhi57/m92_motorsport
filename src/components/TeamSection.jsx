@@ -13,23 +13,23 @@ export const TeamSection = () => {
         <div className="max-w-7xl mx-auto driver-grid">
                 
                 <div className="grid grid-cols-2 lg:grid-cols-4 mt-12 gap-6">
-                    {driver.map((drivers) => (
+                {driver.slice(0, 4).map((drivers) => (
                         <a 
                             key={drivers.id}
                             className="flex flex-col"
                         >
-                            <div className="bg-neutral-700 driver-item-box rounded-md overflow-hidden shadow-md transition duration-300 group-hover:shadow-2xl hover:scale-[1.01]">
+                            <div className="bg-neutral-800 driver-item-box rounded-md overflow-hidden shadow-md transition duration-300 group-hover:shadow-2xl hover:scale-[1.01]">
                                 <img 
-                                    src={`/uploads/${drivers.img}`}
-                                    alt={drivers.driver_name} 
+                                    src={`/uploads/${drivers.driver_img}`}
+                                    alt={drivers.name} 
                                     className="w-full h-90 object-cover aspect-auto opacity-80 transition duration-300 group-hover:opacity-100"
-                                    onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/300x400/171717/999?text=No+Image'; }}
+                                    onError={(e) => { e.target.onerror = null; e.target.src = 'images/the_stig.png'; }}
                                 />
                             </div>
 
                             <div className="pt-2">
                                 <p className="text-sm font-oxanium font-semibold uppercase text-gray-300 group-hover:text-red-500 transition duration-300">
-                                    {drivers.driver_name}
+                                    {drivers.name}
                                 </p>
                             </div>
                         </a>

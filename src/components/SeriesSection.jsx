@@ -1,8 +1,8 @@
 const seriesItems = [
-    {name: "CRC SPRINT SERIES", href: "#hero"},
-    {name: "CROCO ENDURANCE CHAMPIONSHIP", href: "#schedule"},
-    {name: "E-RACING GP GE", href: "#drivers"},
-    {name: "97th SIM RACING", href: "#series"},
+    {name: "CRC SPRINT SERIES", href: "/images/sprintSeriesLogo.png"},
+    {name: "CROCO ENDURANCE CHAMPIONSHIP", href: "/images/enduranceLogo.png"},
+    {name: "E-RACING GP GE", href: "/images/ergpLogo.png"},
+    {name: "97th SIM RACING", href: "/images/src1HoursLogo.png"},
 ];
 
 export const SeriesSection = () => { 
@@ -16,11 +16,11 @@ export const SeriesSection = () => {
                             href={item.href}
                             className="group block"
                         >
-                            <div className="bg-neutral-700 driver-item-box rounded-md overflow-hidden shadow-md transition duration-300 group-hover:shadow-2xl group-hover:scale-[1.01]">
+                            <div className="w-70 h-70 content-center bg-neutral-800 driver-item-box rounded-md overflow-hidden shadow-md transition duration-300 group-hover:shadow-2xl group-hover:scale-[1.01]">
                                 <img 
-                                    src={`https://placehold.co/${item.imagePlaceholder}`} 
+                                    src={item.href} 
                                     alt={item.name} 
-                                    className="w-full h-70 object-cover opacity-80 transition duration-300 group-hover:opacity-100"
+                                    className="w-50 h-50 mx-auto object-contain opacity-80 transition duration-300 group-hover:opacity-100"
                                     onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/300x400/171717/999?text=No+Image'; }}
                                 />
                             </div>
