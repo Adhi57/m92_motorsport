@@ -1,6 +1,6 @@
 import { Navbar } from "../components/navbar";
 import { Hero } from "../components/Hero";
-import { AboutSection } from "../components/aboutSection";
+import { AboutSection } from "../components/AboutSection";
 import { TeamSection } from "../components/TeamSection";
 import { SeriesSection } from "../components/SeriesSection";
 import { SocialSection } from "../components/SocialSection";
