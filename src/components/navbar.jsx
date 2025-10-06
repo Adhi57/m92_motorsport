@@ -25,7 +25,7 @@ export const Navbar = () => {
   }, [location]);
 
   return (
-    <nav className={cn("fixed w-full z-40 transition-all duration-300 xs:bg-black/60 backdrop-blur-sm", "py-5")}>
+    <nav className={cn("fixed w-full z-40 transition-all duration-300, "py-5")}>
       <div className="container flex items-center justify-between mx-auto px-4 md:px-0 ">
         {/* Logo */}
         <Link to="/home">
